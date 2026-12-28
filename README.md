@@ -1,7 +1,7 @@
 # GroupDNA
 Your WhatsApp group chat, decoded, using Python fundamentals and NumPy.
 
-![Report screenshot](Screenshot 2026-12-28 220555.png)
+![Report screenshot](Screenshot_2026_12_28220555.png)
 
 ## Run
 - Notebook: open `GroupDNA_YourName.ipynb` in Colab, upload `hostel_bois.txt`, Run all.
